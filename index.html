@@ -1612,7 +1612,15 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
     if (state.seen[id]) return;
     state.seen[id] = true;
     if (correct) state.right += 1;
-    updateProgress();
+    /* hide the small tag when it repeats the word itself */
+  $$(".word").forEach(function (w) {
+    var s = $(".say", w), h = $("h4", w);
+    if (s && h && s.textContent.trim().toLowerCase() === h.textContent.trim().toLowerCase()) {
+      s.style.display = "none";
+    }
+  });
+
+  updateProgress();
   }
 
   /* ---------- nav ---------- */
