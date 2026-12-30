@@ -180,8 +180,8 @@ section.lesson{padding:52px 0 8px;scroll-margin-top:64px}
   font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;
   color:#7a4b00;background:#fff3d6;border:1px solid #ffe0a3;border-radius:999px;padding:4px 10px;
 }
-.sim-stage{background:#f8fafd;border:1px solid var(--line);border-radius:14px;padding:10px}
-.sim-stage svg{display:block;width:100%;height:auto;max-height:330px;margin:0 auto}
+.sim-stage{background:#f8fafd;border:1px solid var(--line);border-radius:14px;padding:10px;max-width:780px;margin:0 auto}
+.sim-stage svg{display:block;width:100%;height:auto;margin:0 auto}
 .sim-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .btn{
   appearance:none;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:15px;
@@ -599,34 +599,39 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
         </div>
         <div class="sim-stage">
           <svg id="detective" viewBox="0 0 420 230" role="img" aria-label="A landscape with hidden landforms to discover">
-            <rect width="420" height="230" fill="#e8f4ff"/>
-            <path d="M0 190 L60 90 L104 150 L150 78 L206 190 Z" fill="#7d93ad"/>
-            <path d="M150 78 L136 104 L150 110 L164 102 Z" fill="#fff"/>
-            <rect x="0" y="190" width="420" height="40" fill="#cfe3bd"/>
-            <path d="M240 190 L240 132 L372 132 L372 190 Z" fill="#c9a17a"/>
-            <rect x="240" y="126" width="132" height="9" rx="4" fill="#dcc0a0"/>
-            <path d="M300 190 L300 140 L330 140 L336 190 Z" fill="#a97f5c"/>
-            <rect x="360" y="150" width="60" height="40" fill="#8fb7e8"/>
-            <path d="M360 150 L360 190 L352 190 L352 146 Z" fill="#9d9484"/>
-            <path d="M96 190 L104 168 L118 168 L126 190 Z" fill="#b98f6a"/>
-            <path d="M0 190 L0 176 L26 176 L26 190 Z" fill="#b98f6a"/>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Mountain" data-def="A very high landform with a pointy top." data-fx="150" data-fy="96">
-              <circle cx="150" cy="96" r="17" fill="#ffffff" opacity=".92"/><text x="150" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcefff"/><stop offset="1" stop-color="#f4faff"/></linearGradient></defs>
+            <rect width="420" height="230" fill="url(#dsky)"/>
+            <rect x="0" y="180" width="420" height="50" fill="#cfe3bd"/>
+            <path d="M10 180 L62 92 L96 140 L128 78 L168 180 Z" fill="#7d93ad"/>
+            <path d="M62 92 L48 118 L62 124 L74 116 Z" fill="#ffffff"/>
+            <path d="M128 78 L112 108 L128 114 L142 106 Z" fill="#ffffff"/>
+            <path d="M170 180 L170 150 L222 150 L222 180 Z" fill="#b98f6a"/>
+            <path d="M182 180 L196 154 L210 180 Z" fill="#6fa8cf"/>
+            <path d="M170 150 L222 150 L222 158 L170 158 Z" fill="#d8b391"/>
+            <path d="M232 180 L232 128 L340 128 L340 180 Z" fill="#c9a17a"/>
+            <rect x="228" y="120" width="116" height="10" rx="5" fill="#e2c8a8"/>
+            <path d="M348 180 L354 148 L378 148 L384 180 Z" fill="#b98f6a"/>
+            <rect x="352" y="142" width="28" height="7" rx="3" fill="#d8b391"/>
+            <path d="M372 180 L372 118 L388 118 L388 180 Z" fill="#9d9484"/>
+            <rect x="386" y="168" width="34" height="62" fill="#79c2e6"/>
+            <path d="M386 176 q9 5 17 0 q9 -5 17 0 v6 h-34 z" fill="#a8dcf2" opacity=".85"/>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Mountain" data-def="A very high landform with a pointy top.">
+              <circle cx="85" cy="112" r="17" fill="#ffffff" opacity=".92"/><text x="85" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Plateau" data-def="A very wide, raised area of flat land." data-fx="306" data-fy="130">
-              <circle cx="306" cy="130" r="17" fill="#ffffff" opacity=".92"/><text x="306" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Canyon" data-def="A deep, narrow area with steep sides.">
+              <circle cx="196" cy="168" r="17" fill="#ffffff" opacity=".92"/><text x="196" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Butte" data-def="One hill with steep sides and a flat top." data-fx="111" data-fy="178">
-              <circle cx="111" cy="178" r="17" fill="#ffffff" opacity=".92"/><text x="111" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Plateau" data-def="A very wide, raised area of flat land.">
+              <circle cx="270" cy="146" r="17" fill="#ffffff" opacity=".92"/><text x="270" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Canyon" data-def="A deep, narrow area with steep sides." data-fx="318" data-fy="166">
-              <circle cx="318" cy="166" r="17" fill="#ffffff" opacity=".92"/><text x="318" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Butte" data-def="One hill with steep sides and a flat top.">
+              <circle cx="366" cy="162" r="17" fill="#ffffff" opacity=".92"/><text x="366" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Cliff" data-def="A steep rock face at the edge of the water." data-fx="358" data-fy="168">
-              <circle cx="358" cy="168" r="17" fill="#ffffff" opacity=".92"/><text x="358" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Cliff" data-def="A steep rock face at the edge of the water.">
+              <circle cx="380" cy="132" r="15" fill="#ffffff" opacity=".92"/><text x="380" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Sea" data-def="The flat water at the edge of the land. Next to it we find cliffs." data-fx="392" data-fy="176">
-              <circle cx="392" cy="176" r="17" fill="#ffffff" opacity=".92"/><text x="392" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Sea" data-def="The water next to the land. Cliffs often stand at its edge.">
+              <circle cx="404" cy="200" r="15" fill="#ffffff" opacity=".92"/><text x="404" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
             </g>
           </svg>
         </div>
@@ -870,17 +875,29 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
         </div>
         <div class="sim-stage">
           <svg viewBox="0 0 420 220" role="img" aria-label="A wave moving from the ocean towards the coast">
-            <rect width="420" height="220" fill="#eaf6ff"/>
-            <rect x="0" y="120" width="420" height="100" fill="#b9dcf2"/>
-            <path d="M0 120 q30 -8 60 0 q30 8 60 0 q30 -8 60 0 q30 8 60 0 q30 -8 60 0 q30 8 60 0 q30 -8 60 0 v100 H0 Z" fill="#79bde4"/>
-            <g id="tsWave">
-              <path d="M40 120 q26 -54 56 0 q-26 16 -56 0 Z" fill="#2f6f9e"/>
-              <path d="M40 120 q26 -54 56 0" fill="none" stroke="#ffffff" stroke-width="3"/>
+            <defs>
+              <linearGradient id="tsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ecfb"/><stop offset="1" stop-color="#f2f9ff"/></linearGradient>
+              <linearGradient id="tsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc9ea"/><stop offset="1" stop-color="#3f8fbe"/></linearGradient>
+            </defs>
+            <rect width="420" height="220" fill="url(#tsky)"/>
+            <rect x="0" y="118" width="420" height="102" fill="url(#tsea)"/>
+            <path d="M0 118 q26 -7 52 0 q26 7 52 0 q26 -7 52 0 q26 7 52 0 q26 -7 52 0 q26 7 52 0 q26 -7 52 0 v8 H0 Z" fill="#b7dff5" opacity=".85"/>
+            <path d="M326 220 L326 118 L420 118 L420 220 Z" fill="#e6d9b8"/>
+            <rect x="326" y="112" width="94" height="9" fill="#a9c98f"/>
+            <g>
+              <rect x="338" y="78" width="34" height="34" fill="#ffffff" stroke="#cbd5e6" stroke-width="2"/>
+              <path d="M332 78 L355 58 L378 78 Z" fill="#c0653a"/>
+              <rect x="350" y="92" width="10" height="20" fill="#8aa4c4"/>
+              <rect x="382" y="66" width="32" height="46" fill="#ffffff" stroke="#cbd5e6" stroke-width="2"/>
+              <path d="M376 66 L398 48 L420 66 Z" fill="#b8562f"/>
+              <rect x="392" y="82" width="10" height="30" fill="#8aa4c4"/>
             </g>
-            <rect x="330" y="70" width="90" height="60" fill="#cdd9c2"/>
-            <rect x="344" y="46" width="26" height="26" fill="#a9b6a0"/>
-            <rect x="380" y="40" width="30" height="32" fill="#9aa89a"/>
-            <rect x="330" y="130" width="90" height="20" fill="#e8dcc0"/>
+            <g transform="translate(46,118)">
+              <g id="tsWave">
+                <path d="M0 0 C 10 -42 48 -50 66 -18 C 72 -6 66 6 54 10 C 62 -8 50 -22 32 -24 C 16 -26 4 -14 0 0 Z" fill="#2f6f9e"/>
+                <path d="M0 0 C 10 -42 48 -50 66 -18" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+              </g>
+            </g>
           </svg>
         </div>
         <div class="sim-controls">
@@ -899,21 +916,29 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
         </div>
         <div class="sim-stage">
           <svg id="volcanoScene" viewBox="0 0 420 220" role="img" aria-label="A volcano erupting with lava and an ash cloud">
-            <rect width="420" height="220" fill="#eef4fd"/>
-            <path d="M0 200 L150 60 L210 60 L360 200 Z" fill="#6b5b4b"/>
-            <path d="M150 60 L210 60 L230 92 L130 92 Z" fill="#4d4033"/>
+            <defs>
+              <linearGradient id="vsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dce9f7"/><stop offset="1" stop-color="#f6f9fd"/></linearGradient>
+              <linearGradient id="vrock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d6b57"/><stop offset="1" stop-color="#453a2f"/></linearGradient>
+            </defs>
+            <rect width="420" height="220" fill="url(#vsky)"/>
+            <path d="M0 205 L146 72 L214 72 L360 205 Z" fill="url(#vrock)"/>
+            <path d="M146 72 L214 72 L232 106 L128 106 Z" fill="#382f27"/>
+            <path d="M0 205 L420 205 L420 220 L0 220 Z" fill="#cdd9c2"/>
+            <g fill="#4a6b3f">
+              <path d="M46 205 L58 180 L70 205 Z"/><path d="M76 205 L88 186 L100 205 Z"/><path d="M330 205 L342 182 L354 205 Z"/><path d="M360 205 L372 188 L384 205 Z"/>
+            </g>
             <g class="lava">
-              <path d="M180 74 q10 40 -6 60 q18 -8 22 -44 Z" fill="#f0713a"/>
-              <path d="M188 70 q16 44 8 84 q14 -26 6 -70 Z" fill="#ffb347"/>
-              <path d="M170 76 q-12 40 -2 70 q-16 -22 -6 -60 Z" fill="#f0713a"/>
+              <path d="M176 88 q-16 48 -6 80 q-16 -22 -8 -58 Z" fill="#f0713a"/>
+              <path d="M198 88 q18 44 12 88 q18 -38 6 -82 Z" fill="#ffb347"/>
+              <path d="M188 84 q6 34 2 58 q10 -20 6 -56 Z" fill="#ffd98a"/>
             </g>
             <g class="ash">
-              <ellipse cx="182" cy="44" rx="58" ry="26" fill="#9aa3ad" opacity=".85"/>
-              <ellipse cx="214" cy="30" rx="40" ry="18" fill="#b7bec6" opacity=".8"/>
-              <circle cx="150" cy="30" r="7" fill="#8d959d" opacity=".7"/>
-              <circle cx="232" cy="52" r="6" fill="#8d959d" opacity=".7"/>
+              <ellipse cx="180" cy="46" rx="62" ry="27" fill="#9aa3ad" opacity=".85"/>
+              <ellipse cx="216" cy="28" rx="42" ry="18" fill="#b7bec6" opacity=".8"/>
+              <circle cx="142" cy="28" r="8" fill="#8d959d" opacity=".7"/>
+              <circle cx="238" cy="54" r="6" fill="#8d959d" opacity=".7"/>
+              <circle cx="120" cy="48" r="5" fill="#8d959d" opacity=".6"/>
             </g>
-            <rect x="0" y="200" width="420" height="20" fill="#cdd9c2"/>
           </svg>
         </div>
         <div class="sim-controls">
@@ -1872,6 +1897,61 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
       scene.classList.add("erupt");
       out.innerHTML = "<b>Eruption!</b> Hot lava flows over the land and burns buildings, plants and trees. When it cools it becomes hard rock. Ash and gas rise in a big cloud, and mud made of ash and melted ice can run down the slope.";
     });
+  })();
+
+
+  /* ---------- rainfall lab ---------- */
+  (function () {
+    var range = $("#rainRange");
+    if (!range) return;
+    var out = $("#rainOut");
+    var val = $("#rainVal");
+    var sky = $("#rainSky");
+    var ground = $("#rainGround");
+    var house = $("#rainHouse");
+    var sun = $("#rainSun");
+    var drops = $("#rainDrops");
+    var NS = "http://www.w3.org/2000/svg";
+    function paint() {
+      var v = parseInt(range.value, 10);
+      val.textContent = v + "%";
+      if (drops) {
+        while (drops.firstChild) drops.removeChild(drops.firstChild);
+      }
+      if (v < 20) {
+        if (sky) sky.setAttribute("fill", "#fdf3dd");
+        if (ground) ground.setAttribute("fill", "#e6d3a8");
+        if (sun) sun.style.opacity = "1";
+        if (house) house.style.transform = "";
+        if (out) out.innerHTML = "<b>Drought.</b> A long time with almost no rain. The ground dries out, plants die and rivers get low.";
+      } else if (v < 60) {
+        if (sky) sky.setAttribute("fill", "#dff0fb");
+        if (ground) ground.setAttribute("fill", "#b9dca0");
+        if (sun) sun.style.opacity = "0.6";
+        if (house) house.style.transform = "";
+        if (out) out.innerHTML = "<b>Normal rain.</b> Enough water for plants, animals and people.";
+      } else {
+        if (sky) sky.setAttribute("fill", "#b9c7d6");
+        if (ground) ground.setAttribute("fill", "#8fc6e6");
+        if (sun) sun.style.opacity = "0";
+        if (house) house.style.transform = "translateY(6px)";
+        if (out) out.innerHTML = "<b>Flood.</b> Too much rain. Water covers land that is usually dry and goes inside buildings. Sandbags in front of a house help keep the water out.";
+      }
+      var n = Math.round(v / 6);
+      for (var i = 0; i < n; i++) {
+        var r = document.createElementNS(NS, "rect");
+        r.setAttribute("x", String(12 + Math.random() * 372));
+        r.setAttribute("y", String(8 + Math.random() * 74));
+        r.setAttribute("width", "2.4");
+        r.setAttribute("height", "12");
+        r.setAttribute("rx", "1.2");
+        r.setAttribute("fill", "#5b86b5");
+        r.setAttribute("opacity", "0.75");
+        if (drops) drops.appendChild(r);
+      }
+    }
+    range.addEventListener("input", paint);
+    paint();
   })();
 
   /* ---------- tsunami escape game ---------- */
