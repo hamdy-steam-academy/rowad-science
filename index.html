@@ -181,7 +181,7 @@ section.lesson{padding:52px 0 8px;scroll-margin-top:64px}
   color:#7a4b00;background:#fff3d6;border:1px solid #ffe0a3;border-radius:999px;padding:4px 10px;
 }
 .sim-stage{background:#f8fafd;border:1px solid var(--line);border-radius:14px;padding:10px}
-.sim-stage svg{display:block;width:100%;height:auto}
+.sim-stage svg{display:block;width:100%;height:auto;max-height:330px;margin:0 auto}
 .sim-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .btn{
   appearance:none;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:15px;
@@ -486,19 +486,20 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
         <div class="artcard">
           <svg viewBox="0 0 320 170" role="img" aria-label="A butte: a single hill with steep sides and a flat top">
             <rect width="320" height="170" fill="url(#sky1)"/>
-            <path d="M110 60 L210 60 L232 150 L88 150 Z" fill="#b98f6a"/>
-            <path d="M110 60 L210 60 L204 74 L116 74 Z" fill="#d8b391"/>
             <path d="M0 150 L320 150 L320 170 L0 170 Z" fill="#e3d3ae"/>
+            <path d="M126 58 L194 58 L214 150 L106 150 Z" fill="#b98f6a"/>
+            <path d="M126 58 L194 58 L190 72 L130 72 Z" fill="#d8b391"/>
+            <path d="M136 72 L144 150 M184 72 L176 150" stroke="#9c7550" stroke-width="3" opacity=".55"/>
           </svg>
           <div class="cap"><b>Butte</b><span>One hill. Steep sides. Flat top.</span></div>
         </div>
         <div class="artcard">
           <svg viewBox="0 0 320 170" role="img" aria-label="A plateau: a wide area of raised flat land">
             <rect width="320" height="170" fill="url(#sky1)"/>
-            <path d="M40 120 L40 70 L280 70 L280 120 Z" fill="#c9a17a"/>
-            <rect x="40" y="66" width="240" height="10" rx="5" fill="#dcc0a0"/>
-            <path d="M0 120 L320 120 L320 170 L0 170 Z" fill="#c7dcc0"/>
-            <path d="M52 120 L52 170 M268 120 L268 170" stroke="#b08a63" stroke-width="4"/>
+            <path d="M0 150 L320 150 L320 170 L0 170 Z" fill="#c7dcc0"/>
+            <path d="M24 148 L44 92 L276 92 L296 148 Z" fill="#c9a17a"/>
+            <path d="M44 92 L276 92 L272 104 L48 104 Z" fill="#e2c8a8"/>
+            <path d="M60 104 L72 148 M240 104 L228 148" stroke="#b58e66" stroke-width="3" opacity=".7"/>
           </svg>
           <div class="cap"><b>Plateau</b><span>Very wide, raised and flat on top.</span></div>
         </div>
@@ -609,22 +610,22 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
             <path d="M360 150 L360 190 L352 190 L352 146 Z" fill="#9d9484"/>
             <path d="M96 190 L104 168 L118 168 L126 190 Z" fill="#b98f6a"/>
             <path d="M0 190 L0 176 L26 176 L26 190 Z" fill="#b98f6a"/>
-            <g class="hotspot" data-name="Mountain" data-def="A very high landform with a pointy top." data-fx="150" data-fy="96">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Mountain" data-def="A very high landform with a pointy top." data-fx="150" data-fy="96">
               <circle cx="150" cy="96" r="17" fill="#ffffff" opacity=".92"/><text x="150" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" data-name="Plateau" data-def="A very wide, raised area of flat land." data-fx="306" data-fy="130">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Plateau" data-def="A very wide, raised area of flat land." data-fx="306" data-fy="130">
               <circle cx="306" cy="130" r="17" fill="#ffffff" opacity=".92"/><text x="306" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" data-name="Butte" data-def="One hill with steep sides and a flat top." data-fx="111" data-fy="178">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Butte" data-def="One hill with steep sides and a flat top." data-fx="111" data-fy="178">
               <circle cx="111" cy="178" r="17" fill="#ffffff" opacity=".92"/><text x="111" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" data-name="Canyon" data-def="A deep, narrow area with steep sides." data-fx="318" data-fy="166">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Canyon" data-def="A deep, narrow area with steep sides." data-fx="318" data-fy="166">
               <circle cx="318" cy="166" r="17" fill="#ffffff" opacity=".92"/><text x="318" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" data-name="Cliff" data-def="A steep rock face at the edge of the water." data-fx="358" data-fy="168">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Cliff" data-def="A steep rock face at the edge of the water." data-fx="358" data-fy="168">
               <circle cx="358" cy="168" r="17" fill="#ffffff" opacity=".92"/><text x="358" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" data-name="Sea" data-def="The flat water at the edge of the land. Next to it we find cliffs." data-fx="392" data-fy="176">
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Sea" data-def="The flat water at the edge of the land. Next to it we find cliffs." data-fx="392" data-fy="176">
               <circle cx="392" cy="176" r="17" fill="#ffffff" opacity=".92"/><text x="392" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
           </svg>
@@ -1573,6 +1574,11 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
     if (txt) txt.textContent = state.right + "/" + total;
   }
 
+  function lockCheck(q) {
+    var c = q.querySelector(".check");
+    if (c) { c.disabled = true; c.textContent = "Answered"; c.style.opacity = ".45"; }
+  }
+
   function mark(q, correct) {
     var id = q.getAttribute("data-qid");
     if (correct) q.dataset.correct = "1";
@@ -1641,6 +1647,7 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
           fb.innerHTML = (correct ? "<b>Correct.</b> " : "<b>Not quite.</b> The answer is <b>" +
             answer.toUpperCase() + "</b>. ") + (q.getAttribute("data-why") || "");
         }
+        lockCheck(q);
         mark(q, correct);
       });
     }
@@ -1663,6 +1670,7 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
           fb.innerHTML = (correct ? "<b>Correct.</b> " : "<b>The word is " + answers[0] + ".</b> ") +
             (q.getAttribute("data-why") || "");
         }
+        lockCheck(q);
         mark(q, correct);
       });
       if (input) input.addEventListener("keydown", function (e) {
@@ -1706,6 +1714,7 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
           fb.innerHTML = (ok ? "<b>Correct order.</b> " : "<b>Look again.</b> ") +
             (q.getAttribute("data-why") || "");
         }
+        lockCheck(q);
         mark(q, ok);
       });
     }
@@ -1764,6 +1773,9 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
     var spots = $$(".hotspot", svg);
     var found = 0;
     spots.forEach(function (g) {
+      g.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); g.dispatchEvent(new Event("click")); }
+      });
       g.addEventListener("click", function () {
         if (g.dataset.found === "1") return;
         g.dataset.found = "1";
