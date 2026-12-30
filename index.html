@@ -330,7 +330,7 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
 .city.huge{animation:tremble .13s ease-in-out infinite}
 @keyframes tremble{0%,100%{transform:translate(0,0)}25%{transform:translate(-2px,1px)}50%{transform:translate(2px,0)}75%{transform:translate(-1px,-1px)}}
 
-#tsWave{opacity:0}
+#tsWave{opacity:0;transform-origin:50% 100%}
 #tsWave.go{animation:waveRun 5.2s ease-in forwards}
 @keyframes waveRun{
   0%{opacity:0;transform:translate(0,0)}
@@ -601,37 +601,38 @@ footer{margin-top:64px;padding:34px 0 46px;border-top:1px solid var(--line);back
           <svg id="detective" viewBox="0 0 420 230" role="img" aria-label="A landscape with hidden landforms to discover">
             <defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcefff"/><stop offset="1" stop-color="#f4faff"/></linearGradient></defs>
             <rect width="420" height="230" fill="url(#dsky)"/>
-            <rect x="0" y="180" width="420" height="50" fill="#cfe3bd"/>
-            <path d="M10 180 L62 92 L96 140 L128 78 L168 180 Z" fill="#7d93ad"/>
-            <path d="M62 92 L48 118 L62 124 L74 116 Z" fill="#ffffff"/>
-            <path d="M128 78 L112 108 L128 114 L142 106 Z" fill="#ffffff"/>
-            <path d="M170 180 L170 150 L222 150 L222 180 Z" fill="#b98f6a"/>
-            <path d="M182 180 L196 154 L210 180 Z" fill="#6fa8cf"/>
-            <path d="M170 150 L222 150 L222 158 L170 158 Z" fill="#d8b391"/>
-            <path d="M232 180 L232 128 L340 128 L340 180 Z" fill="#c9a17a"/>
-            <rect x="228" y="120" width="116" height="10" rx="5" fill="#e2c8a8"/>
-            <path d="M348 180 L354 148 L378 148 L384 180 Z" fill="#b98f6a"/>
-            <rect x="352" y="142" width="28" height="7" rx="3" fill="#d8b391"/>
-            <path d="M372 180 L372 118 L388 118 L388 180 Z" fill="#9d9484"/>
-            <rect x="386" y="168" width="34" height="62" fill="#79c2e6"/>
-            <path d="M386 176 q9 5 17 0 q9 -5 17 0 v6 h-34 z" fill="#a8dcf2" opacity=".85"/>
+            <path d="M0 170 L136 170 L152 202 L170 202 L186 170 L420 170 L420 230 L0 230 Z" fill="#cfe3bd"/>
+            <path d="M10 170 L55 92 L86 134 L114 100 L140 170 Z" fill="#7d93ad"/>
+            <path d="M55 92 L43 114 L55 120 L67 112 Z" fill="#ffffff"/>
+            <path d="M114 100 L102 122 L114 128 L126 120 Z" fill="#ffffff"/>
+            <path d="M136 170 L152 202 L170 202 L186 170 Z" fill="#9c7550"/>
+            <path d="M140 170 L152 200 L170 200 L182 170 Z" fill="#8f6a4b"/>
+            <rect x="153" y="194" width="16" height="8" fill="#6fa8cf"/>
+            <path d="M200 170 L200 124 L300 124 L300 170 Z" fill="#c9a17a"/>
+            <rect x="196" y="117" width="108" height="9" rx="4" fill="#e2c8a8"/>
+            <path d="M214 133 L226 170 M286 133 L274 170" stroke="#b58e66" stroke-width="3" opacity=".5"/>
+            <path d="M310 170 L316 138 L342 138 L348 170 Z" fill="#b98f6a"/>
+            <rect x="313" y="133" width="32" height="7" rx="3" fill="#d8b391"/>
+            <rect x="366" y="170" width="54" height="60" fill="#79c2e6"/>
+            <path d="M352 170 L352 110 L366 110 L366 170 Z" fill="#9d9484"/>
+            <path d="M366 176 q10 5 20 0 q10 -5 20 0 q8 4 14 0 v6 h-54 z" fill="#a8dcf2" opacity=".85"/>
             <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Mountain" data-def="A very high landform with a pointy top.">
-              <circle cx="85" cy="112" r="17" fill="#ffffff" opacity=".92"/><text x="85" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+              <circle cx="72" cy="126" r="17" fill="#ffffff" opacity=".92"/><text x="72" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
-            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Canyon" data-def="A deep, narrow area with steep sides.">
-              <circle cx="196" cy="168" r="17" fill="#ffffff" opacity=".92"/><text x="196" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+            <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Canyon" data-def="A deep, narrow area with steep sides. Water runs at the bottom.">
+              <circle cx="161" cy="188" r="16" fill="#ffffff" opacity=".92"/><text x="161" y="194" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
             <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Plateau" data-def="A very wide, raised area of flat land.">
-              <circle cx="270" cy="146" r="17" fill="#ffffff" opacity=".92"/><text x="270" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+              <circle cx="250" cy="150" r="17" fill="#ffffff" opacity=".92"/><text x="250" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
             <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Butte" data-def="One hill with steep sides and a flat top.">
-              <circle cx="366" cy="162" r="17" fill="#ffffff" opacity=".92"/><text x="366" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
+              <circle cx="329" cy="156" r="16" fill="#ffffff" opacity=".92"/><text x="329" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#0e9c8d">?</text>
             </g>
             <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Cliff" data-def="A steep rock face at the edge of the water.">
-              <circle cx="380" cy="132" r="15" fill="#ffffff" opacity=".92"/><text x="380" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
+              <circle cx="359" cy="132" r="15" fill="#ffffff" opacity=".92"/><text x="359" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
             </g>
             <g class="hotspot" role="button" tabindex="0" aria-label="Discover this landform" data-name="Sea" data-def="The water next to the land. Cliffs often stand at its edge.">
-              <circle cx="404" cy="200" r="15" fill="#ffffff" opacity=".92"/><text x="404" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
+              <circle cx="396" cy="200" r="15" fill="#ffffff" opacity=".92"/><text x="396" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#0e9c8d">?</text>
             </g>
           </svg>
         </div>
